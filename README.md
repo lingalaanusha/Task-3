@@ -1,3 +1,6 @@
+## Output
+https://github.com/user-attachments/assets/a4a1d2d8-3281-46a1-9893-33ee4581b606
+
 # 📊 Sales Analytics & Deep Dive Analysis Project
 
 ## 🚀 Project Overview
